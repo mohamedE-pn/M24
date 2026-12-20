@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1000">
+<title>بُحاث – مساعد المشروعات البحثية للبكالوريا المصرية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b08;--card:#0f1711;--line:#1f3326;--g:#22c55e;--tx:#e8f3ea;--mut:#8aa592}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--tx);font-family:Cairo,Tahoma,Arial,sans-serif}
+header{padding:22px;border-bottom:1px solid var(--line);background:#0c150e}h1{margin:0;color:var(--g);font-size:28px}header p{color:var(--mut);margin:5px 0}
+main{display:grid;grid-template-columns:480px 1fr;gap:16px;padding:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}.card h2{color:var(--g);font-size:19px;margin:0 0 12px}
+label{display:block;color:var(--mut);margin:12px 0 5px}input,textarea,select{width:100%;padding:12px;border-radius:10px;background:#0a110c;color:var(--tx);border:1px solid var(--line);font:inherit}textarea{min-height:90px}
+button{padding:11px 15px;border-radius:10px;background:#142018;color:var(--tx);border:1px solid var(--line);font:inherit;cursor:pointer}.primary{background:#16a34a;color:#031007;font-weight:bold}
+.preview{background:#fff;color:#111;min-height:70vh;border-radius:12px;padding:28px;line-height:2}.muted{color:var(--mut);font-size:14px}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+</style></head>
+<body><header><h1>بُحاث</h1><p>مساعد المشروعات البحثية – البكالوريا المصرية</p></header>
+<main><div>
+<section class="card"><h2>١) المادة والمشروع</h2><label>المادة</label><select id="subject"><option>اللغة العربية</option><option>اللغة الإنجليزية</option><option>الكيمياء</option><option>الفيزياء</option></select><label>عنوان المشروع</label><input id="title" placeholder="اكتب عنوان المشروع"><label>السؤال البحثي</label><textarea id="question" placeholder="اكتب السؤال البحثي"></textarea></section>
+<section class="card"><h2>٢) بيانات الفريق</h2><label>اسم المجموعة</label><input placeholder="اسم المجموعة"><label>أسماء الطلاب</label><textarea placeholder="اكتب أسماء الطلاب، كل اسم في سطر"></textarea><label>ملاحظات إضافية</label><textarea placeholder="ملاحظاتك حول البحث"></textarea></section>
+<button class="primary" onclick="document.getElementById('previewTitle').textContent=document.getElementById('title').value||'معاينة المشروع';document.getElementById('previewText').textContent=document.getElementById('question').value">معاينة البيانات</button>
+</div><section class="preview"><h2 id="previewTitle">معاينة المشروع</h2><p id="previewText" class="muted">ستظهر بيانات المشروع هنا.</p></section></main></body></html>
